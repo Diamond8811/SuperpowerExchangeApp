@@ -1,0 +1,31 @@
+﻿<Window x:Class="SuperpowerExchangeApp.Windows.CatalogWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SuperpowerExchangeApp.Windows"
+        mc:Ignorable="d"
+        Title="Биржа сверхспособностей" Height="700" Width="1200"
+        WindowState="Maximized">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{StaticResource SecondaryColor}" Padding="10">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <TextBlock Text="{Binding CurrentUser.FullName}" VerticalAlignment="Center" Margin="0,0,15,0"/>
+                <Button x:Name="btnMyContracts" Content="Мои контракты" Click="btnMyContracts_Click" Width="120"/>
+                <Button x:Name="btnMyAbilities" Content="Мои способности" Click="btnMyAbilities_Click" Width="140"/>
+                <Button x:Name="btnManageContracts" Content="Управление контрактами" Click="btnManageContracts_Click" Width="180"/>
+                <Button x:Name="btnAdminPanel" Content="Панель администратора" Click="btnAdminPanel_Click" Width="160"/>
+                <Button x:Name="btnLogout" Content="Выйти" Click="btnLogout_Click" Width="80"/>
+            </StackPanel>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <WrapPanel x:Name="pnlCards" Margin="20" Orientation="Horizontal"/>
+        </ScrollViewer>
+    </Grid>
+</Window>

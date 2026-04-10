@@ -1,0 +1,86 @@
+﻿<Application x:Class="SuperpowerExchangeApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:SuperpowerExchangeApp"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- Цвета -->
+            <SolidColorBrush x:Key="BackgroundColor" Color="#0F0F0F"/>
+            <SolidColorBrush x:Key="SecondaryColor" Color="#1C1C1C"/>
+            <SolidColorBrush x:Key="AccentColor" Color="#00FFFF"/>
+            <SolidColorBrush x:Key="TextColor" Color="#FFFFFF"/>
+
+            <!-- Стиль для кнопок -->
+            <Style TargetType="Button">
+                <Setter Property="Background" Value="{StaticResource AccentColor}"/>
+                <Setter Property="Foreground" Value="#000000"/>
+                <Setter Property="FontFamily" Value="Audiowide"/>
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="Padding" Value="10,5"/>
+                <Setter Property="Margin" Value="5"/>
+                <Setter Property="Cursor" Value="Hand"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}" CornerRadius="5">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Background" Value="#00CCCC"/>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+
+            <!-- Стиль для текстовых полей -->
+            <Style TargetType="TextBox">
+                <Setter Property="Background" Value="{StaticResource SecondaryColor}"/>
+                <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+                <Setter Property="FontFamily" Value="Audiowide"/>
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="BorderBrush" Value="{StaticResource AccentColor}"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="Padding" Value="5"/>
+            </Style>
+
+            <Style TargetType="PasswordBox">
+                <Setter Property="Background" Value="{StaticResource SecondaryColor}"/>
+                <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+                <Setter Property="FontFamily" Value="Audiowide"/>
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="BorderBrush" Value="{StaticResource AccentColor}"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="Padding" Value="5"/>
+            </Style>
+
+            <Style TargetType="Label">
+                <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+                <Setter Property="FontFamily" Value="Audiowide"/>
+                <Setter Property="FontSize" Value="14"/>
+            </Style>
+
+            <Style TargetType="ComboBox">
+                <Setter Property="Background" Value="{StaticResource SecondaryColor}"/>
+                <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+                <Setter Property="FontFamily" Value="Audiowide"/>
+                <Setter Property="BorderBrush" Value="{StaticResource AccentColor}"/>
+            </Style>
+
+            <Style TargetType="ListBox">
+                <Setter Property="Background" Value="{StaticResource SecondaryColor}"/>
+                <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+                <Setter Property="FontFamily" Value="Audiowide"/>
+            </Style>
+
+            <Style TargetType="Window">
+                <Setter Property="Background" Value="{StaticResource BackgroundColor}"/>
+                <Setter Property="FontFamily" Value="Audiowide"/>
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
