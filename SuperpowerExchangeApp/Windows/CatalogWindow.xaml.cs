@@ -218,7 +218,7 @@ namespace SuperpowerExchangeApp.Windows
                 btnAdminPanel.Visibility = Visibility.Visible;
                 btnMyAbilities.Visibility = Visibility.Visible;
             }
-            else if (roleId == 2) // User
+            else if (roleId == 2)
             {
                 btnMyContracts.Visibility = Visibility.Visible;
                 if (Session.CurrentUser.IsDonor == true)
